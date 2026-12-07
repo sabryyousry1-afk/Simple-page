@@ -1,0 +1,191 @@
+body{
+    margin: 0;
+    scroll-behavior: smooth;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+img{
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: 50% 22%;
+  mix-blend-mode: lighten;
+}
+.card{
+    width: 450px;
+    height: 500px;
+    padding: 40px 30px;
+    background: rgba(11, 20, 34, 0.445);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 16px;
+    color: #fff;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+.title{
+    color: #e0e2ff;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 50px;
+    margin: 0;
+}
+.titls{
+    justify-content: center;
+    text-align: center;
+}
+.paragraph{
+   color: #FCD34D;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; 
+   margin-top: 5px;
+   font-size: 20px;
+}
+.login-form{
+    margin-top: 40px;
+}
+.field{
+    margin-bottom: 30px;
+}
+.login-label{
+    color: #e0e2ff;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; 
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+.login-input{
+    background-color: rgba(11, 20, 34, 0.445);
+    border: 1px solid rgba(17, 31, 53, 0.445);
+    border-radius: 8px;
+    height: 40px;
+    width: 400px; 
+    padding: 5px 5px 5px 10px;
+    margin-top: 10px;
+    color: #FCD34D;
+    font-size: 17px;
+}
+.login-input:active{
+    border: 2px solid #ffd54a;
+}
+.password-wrapper {
+    position: relative;
+    width: 400px; /* نفس عرض الـ input عندك */
+    margin-top: 10px;
+}
+
+.password-wrapper .login-input {
+    margin-top: 0;
+     /* مسافة أمان حتى لا يدخل النص تحت العين */
+
+}
+
+.eye-btn {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: #94a3b8;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    padding: 0;
+    transition: 0.3s;
+}
+
+.eye-btn:hover {
+    color: #FCD34D; 
+}
+.submit{
+    width: 100px;
+    height: 50px;
+    background-color: rgba(11, 20, 34, 0.65);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+    font-size: 19px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #e0e2ff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.submit:hover{
+    border-color: #FCD34D;
+}
+#msg {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #FCD34D;
+    color: #1c1924;
+    padding: 25px 50px;
+    border-radius: 16px;
+    font-size: 20px;
+    font-weight: 600;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    z-index: 999;
+}
+
+#msg.show {
+    display: block;
+    animation: pop 0.4s ease;
+}
+
+@keyframes pop {
+    from {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(0.5);
+    }
+    to {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1);
+    }
+}
+.divider {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 22px 0;
+    color: #94a3b8;
+    font-size: 13px;
+    font-family: 'Franklin Gothic Medium', Arial, sans-serif;
+}
+.divider::before,
+.divider::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+.divider span {
+    padding: 0 12px;
+}
+
+/* تنسيق أزرار جوجل وأبل */
+.social-login {
+    display: flex;
+    gap: 15px;
+}
+.social-btn {
+    flex: 1;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: rgba(11, 20, 34, 0.65);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+    color: #e0e2ff;
+    font-size: 15px;
+    font-family: 'Franklin Gothic Medium', Arial, sans-serif;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.social-btn:hover {
+    border-color: #FCD34D;
+}
